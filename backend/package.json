@@ -1,0 +1,32 @@
+{
+  "name": "ciy-taskmaster-backend",
+  "version": "1.0.0",
+  "description": "Backend API for CIY Taskmaster",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "create-super-admin": "node scripts/create-super-admin.js",
+    "setup-admin": "node scripts/create-super-admin.js"
+  },
+  "dependencies": {
+    "@types/multer": "^1.4.13",
+    "bcrypt": "^6.0.0",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.18.3",
+    "express-validator": "^7.0.1",
+    "helmet": "^7.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^2.0.1",
+    "mysql2": "^3.6.5",
+    "pg": "^8.11.3",
+    "socket.io": "^4.8.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}

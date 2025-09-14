@@ -1,0 +1,554 @@
+{
+  "_type": "Project",
+  "_id": "AAAAAAFF+h6SjaM2Hec=",
+  "name": "CIY Taskmaster",
+  "ownedElements": [
+    {
+      "_type": "UMLModel",
+      "_id": "AAAAAAFF+qBWK6M3Z8Y=",
+      "_parent": {
+        "$ref": "AAAAAAFF+h6SjaM2Hec="
+      },
+      "name": "Model",
+      "ownedElements": [
+        {
+          "_type": "UMLPackage",
+          "_id": "AAAAAAGMkUMLqBcwAAA=",
+          "_parent": {
+            "$ref": "AAAAAAFF+qBWK6M3Z8Y="
+          },
+          "name": "Use Case Model",
+          "ownedElements": [
+            {
+              "_type": "UMLUseCaseDiagram",
+              "_id": "AAAAAAGMkUMLqBcxAAA=",
+              "_parent": {
+                "$ref": "AAAAAAGMkUMLqBcwAAA="
+              },
+              "name": "Use Case Diagram",
+              "ownedViews": [
+                {
+                  "_type": "UMLUseCaseSubjectView",
+                  "_id": "AAAAAAGMkUMLqBcyAAA=",
+                  "_parent": {
+                    "$ref": "AAAAAAGMkUMLqBcxAAA="
+                  },
+                  "model": {
+                    "$ref": "AAAAAAGMkUMLqBczAAA="
+                  },
+                  "subViews": [],
+                  "left": 200,
+                  "top": 100,
+                  "width": 800,
+                  "height": 600,
+                  "nameLabel": {
+                    "_type": "LabelView",
+                    "_id": "AAAAAAGMkUMLqBc0AAA=",
+                    "_parent": {
+                      "$ref": "AAAAAAGMkUMLqBcyAAA="
+                    },
+                    "text": "CIY Taskmaster System"
+                  }
+                }
+              ]
+            },
+            {
+              "_type": "UMLSubject",
+              "_id": "AAAAAAGMkUMLqBczAAA=",
+              "_parent": {
+                "$ref": "AAAAAAGMkUMLqBcwAAA="
+              },
+              "name": "CIY Taskmaster System"
+            },
+            {
+              "_type": "UMLActor",
+              "_id": "AAAAAAGMkUMLqBc1AAA=",
+              "_parent": {
+                "$ref": "AAAAAAGMkUMLqBcwAAA="
+              },
+              "name": "Utilisateur"
+            },
+            {
+              "_type": "UMLActor",
+              "_id": "AAAAAAGMkUMLqBc2AAA=",
+              "_parent": {
+                "$ref": "AAAAAAGMkUMLqBcwAAA="
+              },
+              "name": "Chef de Service"
+            },
+            {
+              "_type": "UMLActor",
+              "_id": "AAAAAAGMkUMLqBc3AAA=",
+              "_parent": {
+                "$ref": "AAAAAAGMkUMLqBcwAAA="
+              },
+              "name": "Directeur"
+            },
+            {
+              "_type": "UMLActor",
+              "_id": "AAAAAAGMkUMLqBc4AAA=",
+              "_parent": {
+                "$ref": "AAAAAAGMkUMLqBcwAAA="
+              },
+              "name": "Administrateur"
+            },
+            {
+              "_type": "UMLActor",
+              "_id": "AAAAAAGMkUMLqBc5AAA=",
+              "_parent": {
+                "$ref": "AAAAAAGMkUMLqBcwAAA="
+              },
+              "name": "Super Administrateur"
+            },
+            {
+              "_type": "UMLUseCase",
+              "_id": "AAAAAAGMkUMLqBc6AAA=",
+              "_parent": {
+                "$ref": "AAAAAAGMkUMLqBcwAAA="
+              },
+              "name": "Créer une demande"
+            },
+            {
+              "_type": "UMLUseCase",
+              "_id": "AAAAAAGMkUMLqBc7AAA=",
+              "_parent": {
+                "$ref": "AAAAAAGMkUMLqBcwAAA="
+              },
+              "name": "Consulter mes demandes"
+            },
+            {
+              "_type": "UMLUseCase",
+              "_id": "AAAAAAGMkUMLqBc8AAA=",
+              "_parent": {
+                "$ref": "AAAAAAGMkUMLqBcwAAA="
+              },
+              "name": "Approuver/Rejeter demande"
+            },
+            {
+              "_type": "UMLUseCase",
+              "_id": "AAAAAAGMkUMLqBc9AAA=",
+              "_parent": {
+                "$ref": "AAAAAAGMkUMLqBcwAAA="
+              },
+              "name": "Gérer utilisateurs"
+            },
+            {
+              "_type": "UMLUseCase",
+              "_id": "AAAAAAGMkUMLqBdAAAA=",
+              "_parent": {
+                "$ref": "AAAAAAGMkUMLqBcwAAA="
+              },
+              "name": "Créer collaboration"
+            },
+            {
+              "_type": "UMLUseCase",
+              "_id": "AAAAAAGMkUMLqBdBAAA=",
+              "_parent": {
+                "$ref": "AAAAAAGMkUMLqBcwAAA="
+              },
+              "name": "Gérer tâches"
+            }
+          ]
+        },
+        {
+          "_type": "UMLPackage",
+          "_id": "AAAAAAGMkUMLqBdCAAA=",
+          "_parent": {
+            "$ref": "AAAAAAFF+qBWK6M3Z8Y="
+          },
+          "name": "Class Model",
+          "ownedElements": [
+            {
+              "_type": "UMLClassDiagram",
+              "_id": "AAAAAAGMkUMLqBdDAAA=",
+              "_parent": {
+                "$ref": "AAAAAAGMkUMLqBdCAAA="
+              },
+              "name": "Class Diagram",
+              "ownedViews": []
+            },
+            {
+              "_type": "UMLClass",
+              "_id": "AAAAAAGMkUMLqBdEAAA=",
+              "_parent": {
+                "$ref": "AAAAAAGMkUMLqBdCAAA="
+              },
+              "name": "User",
+              "attributes": [
+                {
+                  "_type": "UMLAttribute",
+                  "_id": "AAAAAAGMkUMLqBdFAAA=",
+                  "_parent": {
+                    "$ref": "AAAAAAGMkUMLqBdEAAA="
+                  },
+                  "name": "id",
+                  "type": "int"
+                },
+                {
+                  "_type": "UMLAttribute",
+                  "_id": "AAAAAAGMkUMLqBdGAAA=",
+                  "_parent": {
+                    "$ref": "AAAAAAGMkUMLqBdEAAA="
+                  },
+                  "name": "nom",
+                  "type": "string"
+                },
+                {
+                  "_type": "UMLAttribute",
+                  "_id": "AAAAAAGMkUMLqBdHAAA=",
+                  "_parent": {
+                    "$ref": "AAAAAAGMkUMLqBdEAAA="
+                  },
+                  "name": "prenom",
+                  "type": "string"
+                },
+                {
+                  "_type": "UMLAttribute",
+                  "_id": "AAAAAAGMkUMLqBdIAAA=",
+                  "_parent": {
+                    "$ref": "AAAAAAGMkUMLqBdEAAA="
+                  },
+                  "name": "email",
+                  "type": "string"
+                },
+                {
+                  "_type": "UMLAttribute",
+                  "_id": "AAAAAAGMkUMLqBdJAAA=",
+                  "_parent": {
+                    "$ref": "AAAAAAGMkUMLqBdEAAA="
+                  },
+                  "name": "role",
+                  "type": "string"
+                },
+                {
+                  "_type": "UMLAttribute",
+                  "_id": "AAAAAAGMkUMLqBdKAAA=",
+                  "_parent": {
+                    "$ref": "AAAAAAGMkUMLqBdEAAA="
+                  },
+                  "name": "service_id",
+                  "type": "int"
+                }
+              ],
+              "operations": [
+                {
+                  "_type": "UMLOperation",
+                  "_id": "AAAAAAGMkUMLqBdLAAA=",
+                  "_parent": {
+                    "$ref": "AAAAAAGMkUMLqBdEAAA="
+                  },
+                  "name": "login",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "AAAAAAGMkUMLqBdMAAA=",
+                      "_parent": {
+                        "$ref": "AAAAAAGMkUMLqBdLAAA="
+                      },
+                      "name": "credentials",
+                      "type": "LoginCredentials"
+                    }
+                  ],
+                  "type": "boolean"
+                },
+                {
+                  "_type": "UMLOperation",
+                  "_id": "AAAAAAGMkUMLqBdNAAA=",
+                  "_parent": {
+                    "$ref": "AAAAAAGMkUMLqBdEAAA="
+                  },
+                  "name": "hasPermission",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "AAAAAAGMkUMLqBdOAAA=",
+                      "_parent": {
+                        "$ref": "AAAAAAGMkUMLqBdNAAA="
+                      },
+                      "name": "permission",
+                      "type": "string"
+                    }
+                  ],
+                  "type": "boolean"
+                }
+              ]
+            },
+            {
+              "_type": "UMLClass",
+              "_id": "AAAAAAGMkUMLqBdPAAA=",
+              "_parent": {
+                "$ref": "AAAAAAGMkUMLqBdCAAA="
+              },
+              "name": "Demande",
+              "attributes": [
+                {
+                  "_type": "UMLAttribute",
+                  "_id": "AAAAAAGMkUMLqBdQAAA=",
+                  "_parent": {
+                    "$ref": "AAAAAAGMkUMLqBdPAAA="
+                  },
+                  "name": "id",
+                  "type": "int"
+                },
+                {
+                  "_type": "UMLAttribute",
+                  "_id": "AAAAAAGMkUMLqBdRAAA=",
+                  "_parent": {
+                    "$ref": "AAAAAAGMkUMLqBdPAAA="
+                  },
+                  "name": "titre",
+                  "type": "string"
+                },
+                {
+                  "_type": "UMLAttribute",
+                  "_id": "AAAAAAGMkUMLqBdSAAA=",
+                  "_parent": {
+                    "$ref": "AAAAAAGMkUMLqBdPAAA="
+                  },
+                  "name": "description",
+                  "type": "string"
+                },
+                {
+                  "_type": "UMLAttribute",
+                  "_id": "AAAAAAGMkUMLqBdTAAA=",
+                  "_parent": {
+                    "$ref": "AAAAAAGMkUMLqBdPAAA="
+                  },
+                  "name": "statut",
+                  "type": "string"
+                },
+                {
+                  "_type": "UMLAttribute",
+                  "_id": "AAAAAAGMkUMLqBdUAAA=",
+                  "_parent": {
+                    "$ref": "AAAAAAGMkUMLqBdPAAA="
+                  },
+                  "name": "user_id",
+                  "type": "int"
+                }
+              ],
+              "operations": [
+                {
+                  "_type": "UMLOperation",
+                  "_id": "AAAAAAGMkUMLqBdVAAA=",
+                  "_parent": {
+                    "$ref": "AAAAAAGMkUMLqBdPAAA="
+                  },
+                  "name": "approve",
+                  "type": "boolean"
+                },
+                {
+                  "_type": "UMLOperation",
+                  "_id": "AAAAAAGMkUMLqBdWAAA=",
+                  "_parent": {
+                    "$ref": "AAAAAAGMkUMLqBdPAAA="
+                  },
+                  "name": "reject",
+                  "type": "boolean"
+                }
+              ]
+            },
+            {
+              "_type": "UMLClass",
+              "_id": "AAAAAAGMkUMLqBdXAAA=",
+              "_parent": {
+                "$ref": "AAAAAAGMkUMLqBdCAAA="
+              },
+              "name": "Task",
+              "attributes": [
+                {
+                  "_type": "UMLAttribute",
+                  "_id": "AAAAAAGMkUMLqBdYAAA=",
+                  "_parent": {
+                    "$ref": "AAAAAAGMkUMLqBdXAAA="
+                  },
+                  "name": "id",
+                  "type": "int"
+                },
+                {
+                  "_type": "UMLAttribute",
+                  "_id": "AAAAAAGMkUMLqBdZAAA=",
+                  "_parent": {
+                    "$ref": "AAAAAAGMkUMLqBdXAAA="
+                  },
+                  "name": "titre",
+                  "type": "string"
+                },
+                {
+                  "_type": "UMLAttribute",
+                  "_id": "AAAAAAGMkUMLqBdaAAA=",
+                  "_parent": {
+                    "$ref": "AAAAAAGMkUMLqBdXAAA="
+                  },
+                  "name": "statut",
+                  "type": "string"
+                },
+                {
+                  "_type": "UMLAttribute",
+                  "_id": "AAAAAAGMkUMLqBdbAAA=",
+                  "_parent": {
+                    "$ref": "AAAAAAGMkUMLqBdXAAA="
+                  },
+                  "name": "assigned_to",
+                  "type": "int"
+                }
+              ],
+              "operations": [
+                {
+                  "_type": "UMLOperation",
+                  "_id": "AAAAAAGMkUMLqBdcAAA=",
+                  "_parent": {
+                    "$ref": "AAAAAAGMkUMLqBdXAAA="
+                  },
+                  "name": "complete",
+                  "type": "boolean"
+                }
+              ]
+            },
+            {
+              "_type": "UMLClass",
+              "_id": "AAAAAAGMkUMLqBddAAA=",
+              "_parent": {
+                "$ref": "AAAAAAGMkUMLqBdCAAA="
+              },
+              "name": "Service",
+              "attributes": [
+                {
+                  "_type": "UMLAttribute",
+                  "_id": "AAAAAAGMkUMLqBdeAAA=",
+                  "_parent": {
+                    "$ref": "AAAAAAGMkUMLqBddAAA="
+                  },
+                  "name": "id",
+                  "type": "int"
+                },
+                {
+                  "_type": "UMLAttribute",
+                  "_id": "AAAAAAGMkUMLqBdfAAA=",
+                  "_parent": {
+                    "$ref": "AAAAAAGMkUMLqBddAAA="
+                  },
+                  "name": "nom",
+                  "type": "string"
+                }
+              ]
+            },
+            {
+              "_type": "UMLClass",
+              "_id": "AAAAAAGMkUMLqBdgAAA=",
+              "_parent": {
+                "$ref": "AAAAAAGMkUMLqBdCAAA="
+              },
+              "name": "Collaboration",
+              "attributes": [
+                {
+                  "_type": "UMLAttribute",
+                  "_id": "AAAAAAGMkUMLqBdhAAA=",
+                  "_parent": {
+                    "$ref": "AAAAAAGMkUMLqBdgAAA="
+                  },
+                  "name": "id",
+                  "type": "int"
+                },
+                {
+                  "_type": "UMLAttribute",
+                  "_id": "AAAAAAGMkUMLqBdiAAA=",
+                  "_parent": {
+                    "$ref": "AAAAAAGMkUMLqBdgAAA="
+                  },
+                  "name": "nom",
+                  "type": "string"
+                }
+              ],
+              "operations": [
+                {
+                  "_type": "UMLOperation",
+                  "_id": "AAAAAAGMkUMLqBdjAAA=",
+                  "_parent": {
+                    "$ref": "AAAAAAGMkUMLqBdgAAA="
+                  },
+                  "name": "addMember",
+                  "type": "boolean"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "_type": "UMLPackage",
+          "_id": "AAAAAAGMkUMLqBdkAAA=",
+          "_parent": {
+            "$ref": "AAAAAAFF+qBWK6M3Z8Y="
+          },
+          "name": "Sequence Model",
+          "ownedElements": [
+            {
+              "_type": "UMLSequenceDiagram",
+              "_id": "AAAAAAGMkUMLqBdlAAA=",
+              "_parent": {
+                "$ref": "AAAAAAGMkUMLqBdkAAA="
+              },
+              "name": "Création Demande",
+              "ownedViews": []
+            },
+            {
+              "_type": "UMLSequenceDiagram",
+              "_id": "AAAAAAGMkUMLqBdmAAA=",
+              "_parent": {
+                "$ref": "AAAAAAGMkUMLqBdkAAA="
+              },
+              "name": "Authentification",
+              "ownedViews": []
+            },
+            {
+              "_type": "UMLSequenceDiagram",
+              "_id": "AAAAAAGMkUMLqBdnAAA=",
+              "_parent": {
+                "$ref": "AAAAAAGMkUMLqBdkAAA="
+              },
+              "name": "Collaboration",
+              "ownedViews": []
+            }
+          ]
+        },
+        {
+          "_type": "UMLPackage",
+          "_id": "AAAAAAGMkUMLqBdoAAA=",
+          "_parent": {
+            "$ref": "AAAAAAFF+qBWK6M3Z8Y="
+          },
+          "name": "Activity Model",
+          "ownedElements": [
+            {
+              "_type": "UMLActivityDiagram",
+              "_id": "AAAAAAGMkUMLqBdpAAA=",
+              "_parent": {
+                "$ref": "AAAAAAGMkUMLqBdoAAA="
+              },
+              "name": "Processus Demande",
+              "ownedViews": []
+            },
+            {
+              "_type": "UMLActivityDiagram",
+              "_id": "AAAAAAGMkUMLqBdqAAA=",
+              "_parent": {
+                "$ref": "AAAAAAGMkUMLqBdoAAA="
+              },
+              "name": "Gestion Tâches",
+              "ownedViews": []
+            },
+            {
+              "_type": "UMLActivityDiagram",
+              "_id": "AAAAAAGMkUMLqBdrAAA=",
+              "_parent": {
+                "$ref": "AAAAAAGMkUMLqBdoAAA="
+              },
+              "name": "Administration",
+              "ownedViews": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
